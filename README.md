@@ -1,11 +1,7 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# Vercel Deployment
 
-  <h1>Built with AI Studio</h2>
+To ensure this app works on Vercel:
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+1. Add `API_KEY` to your Vercel project's **Environment Variables**.
+2. The code is optimized to access `process.env.API_KEY` only when requested by the user, avoiding top-level ReferenceErrors during the initial bundle load in Vite.
